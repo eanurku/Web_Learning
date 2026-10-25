@@ -11,27 +11,27 @@ import { RouterOutlet } from '@angular/router';
 export class App {
   protected readonly title = signal('basics-07-reactive-form');
 
-  userForm:FormGroup = new FormGroup({
+  userForm: FormGroup = new FormGroup({
     userId: new FormControl('0'),
-    userName: new FormControl('',[Validators.required, Validators.minLength(5)]),
+    userName: new FormControl('', [Validators.required, Validators.minLength(5)]),
     fullName: new FormControl(''),
     userEmail: new FormControl(''),
     userPassword: new FormControl(''),
 
   });
 
-  formbuilder:FormBuilder=inject(FormBuilder);
+  formbuilder: FormBuilder = inject(FormBuilder);
 
-  userForm2!:FormGroup;
+  userForm2!: FormGroup;
 
   constructor() {
 
-    this.userForm2=this.formbuilder.group({
-      userId:['0'],
-      userName:['',[Validators.required,Validators.minLength(5)]],
-      fullName:[''],
-      userEmail:[''],
-      userPassword:['']
+    this.userForm2 = this.formbuilder.group({
+      userId: ['0'],
+      userName: ['', [Validators.required, Validators.minLength(5)]],
+      fullName: [''],
+      userEmail: [''],
+      userPassword: ['']
 
     });
 
@@ -40,4 +40,14 @@ export class App {
   onSubmit() {
     console.log(this.userForm.value);
   }
+  onSubmit2() {
+    if (this.userForm2.invalid) {
+      console.log("Invalid Form 2: " + this.userForm2.value);
+      return;
+    }
+    console.log(this.userForm2.value);
+
+  }
+
+
 }
