@@ -19,17 +19,17 @@ class App extends Component {
       
       projects:[
         {
-          id: 1,
+          
           title: 'Business Website',
           category: 'Web Design'
         },
         {
-          id: 2,
+          
           title: 'Social App',
           category: 'Mobile Development'
         },
         {
-          id: 3,
+          
           title: 'Ecommerce Shopping Cart',
           category: 'Web Development'
         }]
@@ -42,6 +42,11 @@ class App extends Component {
 
     console.log("parent component:")
     console.log(newProject)
+
+    let projects = [...this.state.projects];
+    projects.push(newProject);
+    this.setState({ projects: projects });
+
   }
   render() {
     return (

@@ -20,7 +20,6 @@ class AddProject extends Component{
         e.preventDefault()
         this.setState({
             newProject:{
-                id:4,
                 title:this.titleRef.current.value,
                 category:this.categoryRef.current.value
 
@@ -35,7 +34,7 @@ class AddProject extends Component{
         if(this.props.projects)
             projectCategories=this.props.projects.map(item=>
         
-                <option key={item.category} value={item.category}>{item.category}</option>
+                <option key={item.title} value={item.category}>{item.category}</option>
             )
 
         return(
