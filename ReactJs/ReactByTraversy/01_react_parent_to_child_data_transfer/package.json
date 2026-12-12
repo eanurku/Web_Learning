@@ -1,5 +1,5 @@
 {
-  "name": "02_react_pass_parameters",
+  "name": "01_react_parent_to_child_data_transfer",
   "version": "0.1.0",
   "private": true,
   "dependencies": {

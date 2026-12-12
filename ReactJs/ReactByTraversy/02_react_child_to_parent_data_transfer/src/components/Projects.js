@@ -3,6 +3,8 @@ import ProjectItem from "./ProjectItem";
 
 
 class Projects extends Component {
+
+    
     render() {
         let projectItems;
         if (this.props.projects)

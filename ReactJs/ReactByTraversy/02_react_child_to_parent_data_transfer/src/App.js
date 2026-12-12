@@ -2,7 +2,7 @@
 import './App.css';
 import React, { Component } from 'react'
 import Projects from './components/Projects';
-
+import AddProject from './components/AddProject';
 
 class App extends Component {
 
@@ -38,11 +38,17 @@ class App extends Component {
 
   }
 
+  handleAddProject(newProject){
+
+    console.log("parent component:")
+    console.log(newProject)
+  }
   render() {
     return (
 
       <div className="App">
         My App
+        <AddProject  addProject={this.handleAddProject.bind(this)}       projects={this.state.projects} />
         <Projects projects={this.state.projects} />
       </div>
     )

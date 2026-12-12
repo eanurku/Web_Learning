@@ -1,5 +1,5 @@
 {
-  "name": "01-react-props",
+  "name": "02_react_child_to_parent_data_transfer",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
