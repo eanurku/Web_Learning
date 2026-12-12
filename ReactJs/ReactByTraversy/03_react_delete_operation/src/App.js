@@ -49,13 +49,25 @@ class App extends Component {
     this.setState({ projects: projects });
 
   }
+
+  handleDelete(id){
+
+    console.log("finally got the delete id "+id)
+
+    let results = this.state.projects.filter(project=>project.id!=id)
+    this.setState({projects:results})
+
+
+  }
+
+
   render() {
     return (
 
       <div className="App">
         My App
         <AddProject  addProject={this.handleAddProject.bind(this)}       projects={this.state.projects} />
-        <Projects projects={this.state.projects} />
+        <Projects projects={this.state.projects} onDelete={this.handleDelete.bind(this)}/>
       </div>
     )
   }
