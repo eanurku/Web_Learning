@@ -3,6 +3,7 @@ import './App.css';
 import React, { Component } from 'react'
 import Projects from './components/Projects';
 import AddProject from './components/AddProject';
+import { v4 as uuidv4 } from 'uuid';
 
 class App extends Component {
 
@@ -19,17 +20,17 @@ class App extends Component {
       
       projects:[
         {
-          
+          id:uuidv4(),
           title: 'Business Website',
           category: 'Web Design'
         },
         {
-          
+          id:uuidv4(),
           title: 'Social App',
           category: 'Mobile Development'
         },
         {
-          
+          id:uuidv4(),
           title: 'Ecommerce Shopping Cart',
           category: 'Web Development'
         }]

@@ -1,8 +1,12 @@
 import { Component, createRef } from 'react';
+import { v4 as uuidv4 } from 'uuid';
 
 class AddProject extends Component{
 
 
+    static defaultProps={
+        categories:['Web Design','Web Development','Mobile Development']
+    }
 
     constructor(){
         super()
@@ -20,6 +24,7 @@ class AddProject extends Component{
         e.preventDefault()
         this.setState({
             newProject:{
+                id:uuidv4(),
                 title:this.titleRef.current.value,
                 category:this.categoryRef.current.value
 
@@ -31,10 +36,10 @@ class AddProject extends Component{
     render(){
 
         let projectCategories;
-        if(this.props.projects)
-            projectCategories=this.props.projects.map(item=>
+        if(this.props.categories)
+            projectCategories=this.props.categories.map(item=>
         
-                <option key={item.title} value={item.category}>{item.category}</option>
+                <option key={item} value={item}>{item}</option>
             )
 
         return(
