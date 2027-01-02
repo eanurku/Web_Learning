@@ -1,6 +1,6 @@
 
 
-function EventHandling_F() {
+function EventBinding_F() {
 
 
     function handleClick(){
@@ -16,4 +16,4 @@ function EventHandling_F() {
 
 }
 
-export default EventHandling_F;
+export default EventBinding_F;

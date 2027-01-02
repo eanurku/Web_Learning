@@ -10,7 +10,7 @@ import Greet_Props_F from './func_components/03_Greet_props_F'
 import EventHandling_C from './class_components/04_EventHandling_C'
 
 import EventBinding_C from './class_components/05_EventBinding_C'
-import EventBinding_F from './func_components/EventHandling_F'
+import EventBinding_F from './func_components/04_EventBinding_F'
 
 import Counter from './class_components/03_Counter'
 
@@ -48,7 +48,7 @@ export default function App() {
             <EventBinding_C/>
             <EventBinding_F />
 
-            
+
         </div>
 
     )
