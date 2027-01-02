@@ -9,11 +9,12 @@ import Greet_Props_F from './func_components/03_Greet_props_F'
 
 import EventHandling_C from './class_components/04_EventHandling_C'
 
+import Counter from './class_components/03_Counter'
+
 import EventBinding_C from './class_components/05_EventBinding_C'
 import EventBinding_F from './func_components/04_EventBinding_F'
 
-import Counter from './class_components/03_Counter'
-
+import  Destructuring_C  from './class_components/06_Destructuring_C'
 
 export default function App() {
 
@@ -47,6 +48,8 @@ export default function App() {
             {/* Access current Object by Event handlers using Binding */}
             <EventBinding_C/>
             <EventBinding_F />
+
+            <Destructuring_C name="anu" hero="champ"/>
 
 
         </div>
