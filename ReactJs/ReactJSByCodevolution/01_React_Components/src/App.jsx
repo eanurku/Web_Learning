@@ -4,13 +4,15 @@ import Greet_F,{Greet_new_F} from './func_components/01_Greet_F'
 
 import Hello_JSX_F,{Hello_JSX_Original_F} from './func_components/02_JSX'
 
-import Greet_Props_C from './class_components/02_Gree_props_C'
-import Greet_Props_F from './func_components/03_Gree_props_F'
+import Greet_Props_C from './class_components/02_Greet_props_C'
+import Greet_Props_F from './func_components/03_Greet_props_F'
 
-import EventHandling_C from './class_components/EventHandling_C'
-import EventHandling_F from './func_components/EventHandling_F'
+import EventHandling_C from './class_components/04_EventHandling_C'
 
-import Counter from './class_components/Counter'
+import EventBinding_C from './class_components/05_EventBinding_C'
+import EventBinding_F from './func_components/EventHandling_F'
+
+import Counter from './class_components/03_Counter'
 
 
 export default function App() {
@@ -18,23 +20,35 @@ export default function App() {
 
     return (
         <div>
+            {/* creating class and  functional components */}
             <Greet_C/>
             <Greet_F/>
+            {/* creating  functional components using arrow function*/}
             <Greet_new_F/>
 
+            {/* React code without JSX and with JSX */}
             <Hello_JSX_F/>
             <Hello_JSX_Original_F/>
 
+            {/*passing data to components using props */}
             <Greet_Props_C name="chandu" hero="champ"/>
             <Greet_Props_C name="karan" hero="old champ"/>
             <Greet_Props_C name="monu" hero="new champ"/>
 
+
             <Greet_Props_F name="chandu" hero="kramnik"/>
 
-            <Counter/>
+            {/* create/use state for a component */}
+            <Counter name="anu"/>
 
-            <EventHandling_C />
-            <EventHandling_F />
+            {/* create event handlers  */}
+            <EventHandling_C/>
+
+            {/* Access current Object by Event handlers using Binding */}
+            <EventBinding_C/>
+            <EventBinding_F />
+
+            
         </div>
 
     )

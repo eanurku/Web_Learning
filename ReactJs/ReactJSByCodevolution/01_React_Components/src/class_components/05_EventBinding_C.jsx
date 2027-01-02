@@ -1,6 +1,6 @@
 import React from 'react'
 
-class EventHandling_C extends React.Component {
+class EventBinding_C extends React.Component {
 
 
     constructor(props){
@@ -65,4 +65,4 @@ class EventHandling_C extends React.Component {
 
 }
 
-export default EventHandling_C;
+export default EventBinding_C;

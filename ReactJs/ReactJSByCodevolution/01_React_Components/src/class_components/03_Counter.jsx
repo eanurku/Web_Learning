@@ -11,8 +11,10 @@ class Counter extends React.Component {
     }
 
     increment(){
-        this.setState(prevState=>({count:prevState.count+1})
-        ,()=>console.log(this.state));
+        this.setState((prevState,secondParameterIsProps)=>{
+            console.log(secondParameterIsProps)
+            return {count:prevState.count+1}}
+        ,()=>console.log(this.props));
     }
 
     render() {

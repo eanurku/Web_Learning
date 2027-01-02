@@ -3,6 +3,9 @@ import React from 'react'
 class Greet_Props_C extends React.Component{
 
     render(){
+        const {name,hero}=this.props;
+
+        console.log(name+" "+hero)
 
         return (
             <div>
